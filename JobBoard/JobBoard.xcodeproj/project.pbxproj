@@ -1,0 +1,543 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0A774F6D76EE30D3B36D6EB3 /* NetworkJobService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D573CAFED315443C4D2D0135 /* NetworkJobService.swift */; };
+		15A5A6C0BBC2A69F0445C8C4 /* ModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B394DB1B8D0770EFD4BAC5AA /* ModelTests.swift */; };
+		2661939733AE1629BD4E7351 /* SearchBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F90D3AE56A56947964D925C2 /* SearchBarView.swift */; };
+		268D1AF32898FA2C5D5F63B7 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D89B1814E602E99DF714E9B /* ContentView.swift */; };
+		2DAD258F835872F658178496 /* JobDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 127D0B22FEEF0925D2F5464C /* JobDetailView.swift */; };
+		370E1879F273E5783A39C851 /* SavedJobsStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DA208978A3417B02BB955D2 /* SavedJobsStoreTests.swift */; };
+		3BB6C3917244E90D2A40B31F /* MockJobServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CBBDBC4920F506E407467D0 /* MockJobServiceTests.swift */; };
+		45C299D63AFFEF5DCFA8CEF2 /* JobBoardApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E853B8F309D75A10FB5F2831 /* JobBoardApp.swift */; };
+		4C043FFA5874ECFAB7DCA745 /* JobListViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 773BBF037319AFB59D1B6CA2 /* JobListViewModelTests.swift */; };
+		4FD65813BA129962F5ADFCC0 /* Job.swift in Sources */ = {isa = PBXBuildFile; fileRef = 145C79A0309EC175D7E202CC /* Job.swift */; };
+		68D0BD778A92E0AF477882C9 /* FilterSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 679B485C63D63EAA2D848109 /* FilterSheetView.swift */; };
+		69E1747178B611816F63BF30 /* JobListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72FE02A4A78C586E600843A6 /* JobListView.swift */; };
+		6B1E99820071E05CC4CF8E10 /* JobServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51106B688CFCA8A99C8BE195 /* JobServiceProtocol.swift */; };
+		8237FC3DC14200EFDD9A2FD9 /* JobDetailViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E95E1E731AAD8684437FA5E6 /* JobDetailViewModelTests.swift */; };
+		980D7D4E7798D91786ECE72F /* DependencyContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75E91F8C3FC7F812C847154E /* DependencyContainer.swift */; };
+		B0C18D8F185A5E9EFB0B7E06 /* JobCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E78A209B1BB12146B687E6D1 /* JobCardView.swift */; };
+		D0BB6BC1E4094BAD692C1E2C /* StateViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01BFE347CC8D5681ABB6E1B9 /* StateViews.swift */; };
+		E453B6D9130665C766569525 /* SearchQuery.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A1A9B0AAC5F814E1114B136 /* SearchQuery.swift */; };
+		EF389F839E258E7043B56BB1 /* MockJobServiceStub.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6A204231851B8F92B277A46 /* MockJobServiceStub.swift */; };
+		F1BAD11233554E2E0EF8E14A /* JobDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17FAE58BE5CF0FE92B8D81AE /* JobDetailViewModel.swift */; };
+		F2ABEAE2C713728B56A37D44 /* JobListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E4FAAA8B1773EC90AE5D309 /* JobListViewModel.swift */; };
+		F7A6E9FE76B5FF77388854E3 /* MockJobService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 143C7E57DC632DE5DDDCD12D /* MockJobService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		772C137E169138A78F403B0F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 176FFBB14405CD706D0FA2BF /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8EC9E626BDAC6314317116AB;
+			remoteInfo = JobBoard;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		01BFE347CC8D5681ABB6E1B9 /* StateViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StateViews.swift; sourceTree = "<group>"; };
+		040DD4509DC24EEC893CA46B /* JobBoardTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = JobBoardTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		127D0B22FEEF0925D2F5464C /* JobDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JobDetailView.swift; sourceTree = "<group>"; };
+		143C7E57DC632DE5DDDCD12D /* MockJobService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockJobService.swift; sourceTree = "<group>"; };
+		145C79A0309EC175D7E202CC /* Job.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Job.swift; sourceTree = "<group>"; };
+		17FAE58BE5CF0FE92B8D81AE /* JobDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JobDetailViewModel.swift; sourceTree = "<group>"; };
+		51106B688CFCA8A99C8BE195 /* JobServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JobServiceProtocol.swift; sourceTree = "<group>"; };
+		5B1751C00391BB4DE7878F68 /* JobBoard.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = JobBoard.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5D89B1814E602E99DF714E9B /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		5E4FAAA8B1773EC90AE5D309 /* JobListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JobListViewModel.swift; sourceTree = "<group>"; };
+		679B485C63D63EAA2D848109 /* FilterSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterSheetView.swift; sourceTree = "<group>"; };
+		72FE02A4A78C586E600843A6 /* JobListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JobListView.swift; sourceTree = "<group>"; };
+		75E91F8C3FC7F812C847154E /* DependencyContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DependencyContainer.swift; sourceTree = "<group>"; };
+		773BBF037319AFB59D1B6CA2 /* JobListViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JobListViewModelTests.swift; sourceTree = "<group>"; };
+		7A1A9B0AAC5F814E1114B136 /* SearchQuery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchQuery.swift; sourceTree = "<group>"; };
+		7CBBDBC4920F506E407467D0 /* MockJobServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockJobServiceTests.swift; sourceTree = "<group>"; };
+		8DA208978A3417B02BB955D2 /* SavedJobsStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedJobsStoreTests.swift; sourceTree = "<group>"; };
+		B394DB1B8D0770EFD4BAC5AA /* ModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelTests.swift; sourceTree = "<group>"; };
+		B6A204231851B8F92B277A46 /* MockJobServiceStub.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockJobServiceStub.swift; sourceTree = "<group>"; };
+		D573CAFED315443C4D2D0135 /* NetworkJobService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkJobService.swift; sourceTree = "<group>"; };
+		E78A209B1BB12146B687E6D1 /* JobCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JobCardView.swift; sourceTree = "<group>"; };
+		E853B8F309D75A10FB5F2831 /* JobBoardApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JobBoardApp.swift; sourceTree = "<group>"; };
+		E95E1E731AAD8684437FA5E6 /* JobDetailViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JobDetailViewModelTests.swift; sourceTree = "<group>"; };
+		F90D3AE56A56947964D925C2 /* SearchBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchBarView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		04E3DB54CB5F0BC1C613AA1C /* ServiceTests */ = {
+			isa = PBXGroup;
+			children = (
+				7CBBDBC4920F506E407467D0 /* MockJobServiceTests.swift */,
+				B394DB1B8D0770EFD4BAC5AA /* ModelTests.swift */,
+				8DA208978A3417B02BB955D2 /* SavedJobsStoreTests.swift */,
+			);
+			path = ServiceTests;
+			sourceTree = "<group>";
+		};
+		09BAFB216F05B8A47023277C /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				17FAE58BE5CF0FE92B8D81AE /* JobDetailViewModel.swift */,
+				5E4FAAA8B1773EC90AE5D309 /* JobListViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		1F95CB0E648858E11171C844 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				B6A204231851B8F92B277A46 /* MockJobServiceStub.swift */,
+				04E3DB54CB5F0BC1C613AA1C /* ServiceTests */,
+				8E8D17011499AE8EA6ED8EAD /* ViewModelTests */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		62FC44A5E57280D7167EDE0C /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				679B485C63D63EAA2D848109 /* FilterSheetView.swift */,
+				E78A209B1BB12146B687E6D1 /* JobCardView.swift */,
+				F90D3AE56A56947964D925C2 /* SearchBarView.swift */,
+				01BFE347CC8D5681ABB6E1B9 /* StateViews.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		65D6D4557BA82D590CE8D409 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				145C79A0309EC175D7E202CC /* Job.swift */,
+				7A1A9B0AAC5F814E1114B136 /* SearchQuery.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		6F55A4FBABCCC62B97447009 = {
+			isa = PBXGroup;
+			children = (
+				88D3684D06A6B6EAE0D20D58 /* App */,
+				65D6D4557BA82D590CE8D409 /* Models */,
+				9435D6D751CC9FDE6E2B24D1 /* Services */,
+				1F95CB0E648858E11171C844 /* Tests */,
+				09BAFB216F05B8A47023277C /* ViewModels */,
+				AB265C83F2850A8A9FC9975D /* Views */,
+				8412417F79457AD7F3EE525A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8412417F79457AD7F3EE525A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5B1751C00391BB4DE7878F68 /* JobBoard.app */,
+				040DD4509DC24EEC893CA46B /* JobBoardTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		88D3684D06A6B6EAE0D20D58 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				75E91F8C3FC7F812C847154E /* DependencyContainer.swift */,
+				E853B8F309D75A10FB5F2831 /* JobBoardApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		896D7CCA52C7E1F65257266F /* JobList */ = {
+			isa = PBXGroup;
+			children = (
+				72FE02A4A78C586E600843A6 /* JobListView.swift */,
+			);
+			path = JobList;
+			sourceTree = "<group>";
+		};
+		8E8D17011499AE8EA6ED8EAD /* ViewModelTests */ = {
+			isa = PBXGroup;
+			children = (
+				E95E1E731AAD8684437FA5E6 /* JobDetailViewModelTests.swift */,
+				773BBF037319AFB59D1B6CA2 /* JobListViewModelTests.swift */,
+			);
+			path = ViewModelTests;
+			sourceTree = "<group>";
+		};
+		9435D6D751CC9FDE6E2B24D1 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				51106B688CFCA8A99C8BE195 /* JobServiceProtocol.swift */,
+				143C7E57DC632DE5DDDCD12D /* MockJobService.swift */,
+				D573CAFED315443C4D2D0135 /* NetworkJobService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		AB265C83F2850A8A9FC9975D /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				5D89B1814E602E99DF714E9B /* ContentView.swift */,
+				62FC44A5E57280D7167EDE0C /* Components */,
+				EFCA0DA98815EBE36F094823 /* JobDetail */,
+				896D7CCA52C7E1F65257266F /* JobList */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		EFCA0DA98815EBE36F094823 /* JobDetail */ = {
+			isa = PBXGroup;
+			children = (
+				127D0B22FEEF0925D2F5464C /* JobDetailView.swift */,
+			);
+			path = JobDetail;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8EC9E626BDAC6314317116AB /* JobBoard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 85E99A5274D4653EDE4F7DA6 /* Build configuration list for PBXNativeTarget "JobBoard" */;
+			buildPhases = (
+				0DE938F6EB85FFCF2958353A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = JobBoard;
+			packageProductDependencies = (
+			);
+			productName = JobBoard;
+			productReference = 5B1751C00391BB4DE7878F68 /* JobBoard.app */;
+			productType = "com.apple.product-type.application";
+		};
+		944DD54401EF871CA7F2CA15 /* JobBoardTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6D9243C35351524845FA2118 /* Build configuration list for PBXNativeTarget "JobBoardTests" */;
+			buildPhases = (
+				E68DF44435FE129A6D186641 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A919DAE5D20CC7C4F35B1D7F /* PBXTargetDependency */,
+			);
+			name = JobBoardTests;
+			packageProductDependencies = (
+			);
+			productName = JobBoardTests;
+			productReference = 040DD4509DC24EEC893CA46B /* JobBoardTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		176FFBB14405CD706D0FA2BF /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					8EC9E626BDAC6314317116AB = {
+						DevelopmentTeam = "";
+					};
+					944DD54401EF871CA7F2CA15 = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = 9FF32ACC9754E92AE0E6E643 /* Build configuration list for PBXProject "JobBoard" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 6F55A4FBABCCC62B97447009;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8412417F79457AD7F3EE525A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8EC9E626BDAC6314317116AB /* JobBoard */,
+				944DD54401EF871CA7F2CA15 /* JobBoardTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0DE938F6EB85FFCF2958353A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				268D1AF32898FA2C5D5F63B7 /* ContentView.swift in Sources */,
+				980D7D4E7798D91786ECE72F /* DependencyContainer.swift in Sources */,
+				68D0BD778A92E0AF477882C9 /* FilterSheetView.swift in Sources */,
+				4FD65813BA129962F5ADFCC0 /* Job.swift in Sources */,
+				45C299D63AFFEF5DCFA8CEF2 /* JobBoardApp.swift in Sources */,
+				B0C18D8F185A5E9EFB0B7E06 /* JobCardView.swift in Sources */,
+				2DAD258F835872F658178496 /* JobDetailView.swift in Sources */,
+				F1BAD11233554E2E0EF8E14A /* JobDetailViewModel.swift in Sources */,
+				69E1747178B611816F63BF30 /* JobListView.swift in Sources */,
+				F2ABEAE2C713728B56A37D44 /* JobListViewModel.swift in Sources */,
+				6B1E99820071E05CC4CF8E10 /* JobServiceProtocol.swift in Sources */,
+				F7A6E9FE76B5FF77388854E3 /* MockJobService.swift in Sources */,
+				0A774F6D76EE30D3B36D6EB3 /* NetworkJobService.swift in Sources */,
+				2661939733AE1629BD4E7351 /* SearchBarView.swift in Sources */,
+				E453B6D9130665C766569525 /* SearchQuery.swift in Sources */,
+				D0BB6BC1E4094BAD692C1E2C /* StateViews.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E68DF44435FE129A6D186641 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8237FC3DC14200EFDD9A2FD9 /* JobDetailViewModelTests.swift in Sources */,
+				4C043FFA5874ECFAB7DCA745 /* JobListViewModelTests.swift in Sources */,
+				EF389F839E258E7043B56BB1 /* MockJobServiceStub.swift in Sources */,
+				3BB6C3917244E90D2A40B31F /* MockJobServiceTests.swift in Sources */,
+				15A5A6C0BBC2A69F0445C8C4 /* ModelTests.swift in Sources */,
+				370E1879F273E5783A39C851 /* SavedJobsStoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A919DAE5D20CC7C4F35B1D7F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8EC9E626BDAC6314317116AB /* JobBoard */;
+			targetProxy = 772C137E169138A78F403B0F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		14034529CB7512E289C599C4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = JobBoard/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourname.JobBoard;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3AB39F55287F15E69B916E30 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourname.JobBoardTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/JobBoard.app/JobBoard";
+			};
+			name = Release;
+		};
+		7D13B29C60D9C744B6F7F25A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		9909BEE25DA4F077B2F564DF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = JobBoard/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourname.JobBoard;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DE87C91B96FC1C93148978AD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourname.JobBoardTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/JobBoard.app/JobBoard";
+			};
+			name = Debug;
+		};
+		E9DECB6059F6FACC6C9AB4F3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6D9243C35351524845FA2118 /* Build configuration list for PBXNativeTarget "JobBoardTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DE87C91B96FC1C93148978AD /* Debug */,
+				3AB39F55287F15E69B916E30 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		85E99A5274D4653EDE4F7DA6 /* Build configuration list for PBXNativeTarget "JobBoard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				14034529CB7512E289C599C4 /* Debug */,
+				9909BEE25DA4F077B2F564DF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9FF32ACC9754E92AE0E6E643 /* Build configuration list for PBXProject "JobBoard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7D13B29C60D9C744B6F7F25A /* Debug */,
+				E9DECB6059F6FACC6C9AB4F3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 176FFBB14405CD706D0FA2BF /* Project object */;
+}
